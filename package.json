@@ -1,0 +1,21 @@
+{
+  "name": "team-networking",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agotanemes96/team-networking.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/agotanemes96/team-networking/issues"
+  },
+  "homepage": "https://github.com/agotanemes96/team-networking#readme"
+}
